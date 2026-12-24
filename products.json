@@ -1,5 +1,20 @@
 [
   {
+    "id": "audio-technica-sound-burger",
+    "name": "오디오테크니카 Sound Burger AT-SB727",
+    "brand": "Audio-Technica",
+    "category": "오디오",
+    "blurb": "블랙 · 휴대용 벨트 드라이브 턴테이블 · 블루투스 5.2 · 약 12시간 재생 · 900g",
+    "price": 155000,
+    "originalPrice": 279000,
+    "priceNote": null,
+    "date": "2026-12-24",
+    "image": "images/audio-technica-sound-burger.jpg",
+    "link": "https://link.coupang.com/a/jJ9qS7I7I4",
+    "tags": ["오디오테크니카", "Audio-Technica", "사운드버거", "Sound Burger", "AT-SB727", "턴테이블", "LP", "블루투스", "포터블턴테이블"],
+    "pick": true
+  },
+  {
     "id": "nothing-headphone-1",
     "name": "낫싱 Nothing Headphone (1)",
     "brand": "Nothing",
