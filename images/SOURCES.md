@@ -1,0 +1,20 @@
+# 상품 이미지 출처 (2026-12-24 수집 · 800×800 정사각 크롭)
+
+스토어 썸네일은 각 브랜드 공식 페이지/공식 판매 채널의 제품 이미지를 내려받아 1:1로 크롭했습니다.
+
+| 파일 | 상품 | 출처 |
+| --- | --- | --- |
+| nothing-headphone-1.jpg | 낫싱 Nothing Headphone (1) (화이트) | nothing.tech 공식 Shopify CDN — `cdn.shopify.com/s/files/1/0585/1172/0640/files/headphone-1-white-3_4-view-thumbnail.webp` |
+| fellow-stagg-ekg-pro.jpg | 펠로우 스태그 EKG PRO 매트 화이트 | 국내 공식 수입사 로프트샵 상품 이미지 — `ecimg.cafe24img.com/pg1855b32701587088/loftshop2025/web/product/big/20250515/de6706adc7652ceb01306a05f0532ccf.jpg` |
+| peak-design-tech-pouch.jpg | 피크디자인 테크 파우치 차콜 | Peak Design 공식 Shopify CDN — `cdn.shopify.com/s/files/1/2986/1172/files/tech-pouch-charcoal-1.jpg` |
+| belkin-ultracharge-3in1.jpg | 벨킨 울트라차지 3in1 Qi2 25W (WIZ052krWH) | 벨킨 공식 네이버 브랜드스토어 — `shop-phinf.pstatic.net/20260820_111/1787192601193xc06m_JPEG/3846743216915240_589931186.jpg` |
+| marshall-emberton-iii.jpg | 마샬 엠버튼3 크림 | KREAM 공식 상품 이미지(크림) — `kream-phinf.pstatic.net/.../a_e1bad9631ae549339b5485c577a4a1c9.png` |
+| lumena-space-on-plus.jpg | 루메나 SPACE ON PLUS 포레스트그린 | KREAM 공식 상품 이미지(포레스트그린) — `kream-phinf.pstatic.net/.../a_5f955312db584f39b404a9bfcde39a8e.png` |
+| vornado-660w.jpg | 보네이도 에어써큘레이터 660W 화이트 | Vornado 공식 스토어(화이트 variant) — `cdn.shopify.com/s/files/1/0603/0114/8254/files/137002.jpg` |
+| elago-90-degree-cable.jpg | 엘라고 60W PD C to C 90도 케이블 (화이트) | elago 공식 스토어 — `www.elago.com/cdn/shop/files/ECA-90D-CC-2M-WH.jpg` |
+| dji-romo-p2.jpg | DJI ROMO P2 워터탱크 버전 | DJI 공식 스토어 — `se-cdn.djiits.com/tpc/uploads/spu/cover/27bbf7a21c219459dc3d3fdc8363bfa5@ultra.png` |
+| sharge-disk-pro-2.jpg | 샤지 Disk Pro 2 | SHARGE 공식 스토어 — `sharge.com/cdn/shop/files/20261022-165749.png` |
+| rotima-humidifier-j6.jpg | 로티마 초음파 가습기 4L | 쿠팡 상품 대표이미지(vendor_inventory) — `thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/1324/f88329eecb87e91da64d4b7546ca76cf803bf1df0800046d27b67bb588f7.jpg` |
+| hanil-electric-cushion.jpg | 한일의료기 탄소열선 전기방석 황토 | 쿠팡 상품 대표이미지 — `img1c.coupangcdn.com/image/retail/images/60886860104683-1615ee2e-ab02-4611-b0fd-7afe0d9a9d4a.jpg` |
+
+> 새 상품을 추가할 때도 같은 방식으로 공식/대표 이미지를 800×800 정사각으로 저장해 `images/`에 넣고 `products.json`에 파일명을 적으면 됩니다.
