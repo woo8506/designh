@@ -9,6 +9,10 @@
   const DEALS = '할인상품';
   const NEW_WINDOW_DAYS = 14;
 
+  // 최근 48시간 클릭 카운터 (Cloudflare Worker + KV) — 실패해도 조용히 무시
+  const CLICK_API = 'https://designh-click-counter.woo8506.workers.dev';
+  const CLICK_TIMEOUT_MS = 3500;
+
   const $ = (sel, root = document) => root.querySelector(sel);
   const won = new Intl.NumberFormat('ko-KR');
   const formatPrice = (n) => `${won.format(n)}원`;
@@ -50,6 +54,7 @@
         .sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
 
       init();
+      refreshClickCounts();
     } catch (err) {
       console.error('[designh] 상품 목록을 불러오지 못했습니다.', err);
       const grid = $('#grid');
@@ -80,6 +85,57 @@
   function toCount(v) {
     const n = typeof v === 'number' ? v : Number(v);
     return Number.isFinite(n) && n > 0 ? n : 0;
+  }
+
+  /* ───────────────── 최근 48시간 클릭수 (Cloudflare Worker + KV) ───────────────── */
+  async function refreshClickCounts() {
+    if (!CLICK_API) return;
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), CLICK_TIMEOUT_MS);
+    try {
+      const res = await fetch(`${CLICK_API}/counts`, { cache: 'no-store', signal: ctrl.signal });
+      if (!res.ok) return;
+      const counts = await res.json();
+      if (!counts || typeof counts !== 'object') return;
+
+      let changed = false;
+      state.products.forEach((p) => {
+        const next = toCount(counts[p.id]);
+        if (next !== p.clicks2d) {
+          p.clicks2d = next;
+          changed = true;
+        }
+      });
+      // 추천 상품 순서만 최신 클릭순으로 다시 그림
+      if (changed) renderPicks();
+    } catch (_) {
+      // 타임아웃·네트워크 오류 시 조용히 products.json 기준 순서 유지
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
+  function sendClick(id) {
+    if (!CLICK_API || !id) return;
+    const url = `${CLICK_API}/click?id=${encodeURIComponent(id)}`;
+    try {
+      if (navigator.sendBeacon && navigator.sendBeacon(url)) return;
+    } catch (_) { /* fetch로 재시도 */ }
+    try {
+      fetch(url, { method: 'POST', keepalive: true, mode: 'no-cors' }).catch(() => {});
+    } catch (_) { /* 클릭 집계 실패는 무시 */ }
+  }
+
+  function setupClickTracking() {
+    const handle = (e) => {
+      if (e.type === 'auxclick' && e.button !== 1) return;
+      if (e.type === 'click' && e.button !== 0) return;
+      const link = e.target && e.target.closest ? e.target.closest('a[data-product-id]') : null;
+      if (!link) return;
+      sendClick(link.getAttribute('data-product-id'));
+    };
+    document.addEventListener('click', handle, true);
+    document.addEventListener('auxclick', handle, true);
   }
 
   /* ───────────────────────── 가격 표시 ───────────────────────── */
@@ -147,6 +203,7 @@
       return;
     }
     el.href = latest.link;
+    el.dataset.productId = latest.id;
     el.target = '_blank';
     el.rel = 'noopener noreferrer sponsored';
     el.setAttribute('aria-label', `${latest.name} — 쿠팡에서 보기 (새 창)`);
@@ -182,7 +239,7 @@
         ? `<span class="pick__price">${formatPrice(p.price)}</span>`
         : `<span class="pick__price">가격 확인</span>`;
       return `
-        <a class="pick" href="${esc(p.link)}" target="_blank" rel="noopener noreferrer sponsored"
+        <a class="pick" href="${esc(p.link)}" data-product-id="${esc(p.id)}" target="_blank" rel="noopener noreferrer sponsored"
            aria-label="${esc(p.name)} — 쿠팡에서 보기 (새 창)">
           <span class="pick__media">
             <img src="${esc(p.image)}" alt="${esc(p.imageAlt)}" loading="lazy" width="800" height="800">
@@ -212,7 +269,7 @@
     track.innerHTML = deals.map((p) => {
       const off = discountRate(p);
       return `
-        <a class="pick deal" href="${esc(p.link)}" target="_blank" rel="noopener noreferrer sponsored"
+        <a class="pick deal" href="${esc(p.link)}" data-product-id="${esc(p.id)}" target="_blank" rel="noopener noreferrer sponsored"
            aria-label="${esc(p.name)} — ${off}% 할인, 쿠팡에서 보기 (새 창)">
           <span class="pick__media">
             <img src="${esc(p.image)}" alt="${esc(p.imageAlt)}" loading="lazy" width="800" height="800">
@@ -347,7 +404,7 @@
 
     grid.innerHTML = items.map((p) => `
       <article class="card">
-        <a class="card__link" href="${esc(p.link)}" target="_blank" rel="noopener noreferrer sponsored"
+        <a class="card__link" href="${esc(p.link)}" data-product-id="${esc(p.id)}" target="_blank" rel="noopener noreferrer sponsored"
            aria-label="${esc(p.name)} — 쿠팡에서 보기 (새 창)">
           <span class="card__media">
             <img src="${esc(p.image)}" alt="${esc(p.imageAlt)}" loading="lazy" width="800" height="800">
@@ -478,6 +535,7 @@
     setupCarousels();
     setupSearch();
     setupShare();
+    setupClickTracking();
   }
 
   if (document.readyState === 'loading') {

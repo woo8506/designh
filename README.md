@@ -12,6 +12,7 @@ designh-store/
 ├── app.js              렌더링 · 검색 · 카테고리 필터 · 공유 · 가로 스크롤
 ├── products.json       ★ 상품 데이터 (새 상품은 여기에 한 항목 추가)
 ├── images/             상품 썸네일 (1:1 · 800×800 JPEG, 로컬 상대경로)
+├── worker/             Cloudflare Worker(클릭 카운터) 소스 사본 — 배포는 Cloudflare 대시보드에서 함
 └── README.md
 ```
 
@@ -45,6 +46,10 @@ designh-store/
 - `date`가 가장 최신인 상품이 헤더의 **"최근 올라온 상품"** 카드에 자동으로 올라갑니다.
 - `category`는 `오디오`, `테크·충전`, `홈카페·조명`, `가전·데스크`, `가방·정리` 중 하나를 쓰면 칩 순서가 고정됩니다. 새 카테고리도 그냥 추가하면 자동으로 칩이 생깁니다.
 - 모든 상품 링크는 `target="_blank" rel="noopener noreferrer sponsored"`로 열립니다.
+
+## 실시간 클릭 카운터 (Cloudflare Workers + KV)
+
+- 상품 링크를 누르면 `POST https://designh-click-counter.woo8506.workers.dev/click?id=<상품 id>`로 클릭이 집계되고(UTC 시간 버킷 키 `c:YYYYMMDDHH:<id>`, TTL 172800초 = 48시간 뒤 자동 만료), 페이지 로드 시 `GET /counts`로 최근 48시간 클릭수를 받아 추천 상품(`pick`) 순서에 반영합니다. Worker·KV 이름은 `designh-click-counter` / `designh-clicks`, Worker 소스는 `worker/designh-click-counter.js`. 한도: 무료 KV 일일 쓰기 1,000건.
 
 ## 로컬 확인
 
