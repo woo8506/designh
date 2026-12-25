@@ -1,5 +1,20 @@
 [
   {
+    "id": "balmuda-the-clock",
+    "name": "발뮤다 The Clock",
+    "brand": "BALMUDA",
+    "category": "가전·데스크",
+    "blurb": "실버 · 알루미늄 바디 · 75개 LED 빛 시계 · 약 24시간 배터리 · 259g",
+    "price": 629000,
+    "originalPrice": 649000,
+    "priceNote": "해외 발송 · 1/18 도착 예정 · 반품비 60,000원",
+    "date": "2026-12-25",
+    "image": "images/balmuda-the-clock.jpg",
+    "link": "https://link.coupang.com/a/jLOAm1NBE4",
+    "tags": ["발뮤다", "BALMUDA", "The Clock", "더클락", "탁상시계", "알람시계", "무드등", "인테리어소품", "실버"],
+    "pick": true
+  },
+  {
     "id": "audio-technica-sound-burger",
     "name": "오디오테크니카 Sound Burger AT-SB727",
     "brand": "Audio-Technica",
