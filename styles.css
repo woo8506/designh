@@ -367,6 +367,32 @@ s { text-decoration-thickness: 1px; }
 }
 .pick__price { font-weight: 700; color: var(--ink); }
 
+/* 할인 상품 카드 (할인율 배지 + 할인가·원가) */
+.deal__badge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1.35;
+  letter-spacing: 0;
+}
+.deal__cat { display: block; margin-top: 8px; }
+.deal .pick__name { margin-top: 2px; }
+.deal__price {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 5px;
+}
+.deal__now { font-size: 13px; font-weight: 800; letter-spacing: -0.025em; color: var(--ink); }
+.deal__was { font-size: 11px; color: var(--muted); }
+
 .carousel__nav {
   position: absolute;
   top: calc(var(--pick-size) / 2 - 20px);
@@ -628,6 +654,7 @@ img.is-placeholder { background: var(--surface); object-fit: contain !important;
   .section { margin-top: 40px; }
   .section__head h2 { font-size: 19px; }
   .carousel__track { gap: 16px; }
+  .deal__now { font-size: 14px; }
 
   .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px 16px; }
   .card__name { font-size: 14px; }

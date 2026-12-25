@@ -12,7 +12,8 @@
     "image": "images/balmuda-the-clock.jpg",
     "link": "https://link.coupang.com/a/jLOAm1NBE4",
     "tags": ["발뮤다", "BALMUDA", "The Clock", "더클락", "탁상시계", "알람시계", "무드등", "인테리어소품", "실버"],
-    "pick": true
+    "pick": true,
+    "clicks2d": 0
   },
   {
     "id": "audio-technica-sound-burger",
@@ -27,7 +28,8 @@
     "image": "images/audio-technica-sound-burger.jpg",
     "link": "https://link.coupang.com/a/jJ9qS7I7I4",
     "tags": ["오디오테크니카", "Audio-Technica", "사운드버거", "Sound Burger", "AT-SB727", "턴테이블", "LP", "블루투스", "포터블턴테이블"],
-    "pick": true
+    "pick": true,
+    "clicks2d": 0
   },
   {
     "id": "nothing-headphone-1",
@@ -42,7 +44,8 @@
     "image": "images/nothing-headphone-1.jpg",
     "link": "https://link.coupang.com/a/jIuj7w1OWO",
     "tags": ["낫싱", "Nothing", "헤드폰", "노이즈캔슬링", "ANC", "무선헤드폰", "KEF", "LDAC", "화이트", "블랙"],
-    "pick": true
+    "pick": true,
+    "clicks2d": 0
   },
   {
     "id": "fellow-stagg-ekg-pro",
@@ -57,7 +60,8 @@
     "image": "images/fellow-stagg-ekg-pro.jpg",
     "link": "https://link.coupang.com/a/jGPAOmiMh3",
     "tags": ["펠로우", "Fellow", "스태그", "EKG", "전기주전자", "구즈넥", "드립포트", "홈카페", "커피"],
-    "pick": true
+    "pick": true,
+    "clicks2d": 0
   },
   {
     "id": "peak-design-tech-pouch",
@@ -72,7 +76,8 @@
     "image": "images/peak-design-tech-pouch.jpg",
     "link": "https://link.coupang.com/a/jFa0Sj8Yiy",
     "tags": ["피크디자인", "Peak Design", "테크파우치", "파우치", "가방정리", "케이블정리", "차콜"],
-    "pick": true
+    "pick": true,
+    "clicks2d": 0
   },
   {
     "id": "belkin-ultracharge-3in1",
@@ -87,7 +92,8 @@
     "image": "images/belkin-ultracharge-3in1.jpg",
     "link": "https://link.coupang.com/a/jDvS2838Ee",
     "tags": ["벨킨", "Belkin", "무선충전", "Qi2", "맥세이프", "3in1", "충전독", "울트라차지"],
-    "pick": true
+    "pick": true,
+    "clicks2d": 0
   },
   {
     "id": "marshall-emberton-iii",
@@ -102,7 +108,8 @@
     "image": "images/marshall-emberton-iii.jpg",
     "link": "https://link.coupang.com/a/jBQ8937bC8",
     "tags": ["마샬", "Marshall", "엠버튼", "Emberton", "블루투스스피커", "포터블스피커", "스피커", "크림"],
-    "pick": true
+    "pick": true,
+    "clicks2d": 0
   },
   {
     "id": "lumena-space-on-plus",
@@ -117,7 +124,8 @@
     "image": "images/lumena-space-on-plus.jpg",
     "link": "https://link.coupang.com/a/jAb3KM2s68",
     "tags": ["루메나", "LUMENA", "스페이스온", "SPACE ON", "테이블램프", "무드등", "조명", "무선조명", "캠핑조명"],
-    "pick": true
+    "pick": true,
+    "clicks2d": 0
   },
   {
     "id": "vornado-660w",
@@ -132,7 +140,8 @@
     "image": "images/vornado-660w.jpg",
     "link": "https://link.coupang.com/a/jyxaZVzpNk",
     "tags": ["보네이도", "Vornado", "에어써큘레이터", "서큘레이터", "선풍기", "공기순환", "화이트"],
-    "pick": true
+    "pick": true,
+    "clicks2d": 0
   },
   {
     "id": "hanil-electric-cushion",
@@ -147,7 +156,8 @@
     "image": "images/hanil-electric-cushion.jpg",
     "link": "https://link.coupang.com/a/jwSioE8KL7",
     "tags": ["한일의료기", "HanilMedical", "전기방석", "전기매트", "온열", "황토", "겨울", "사무실"],
-    "pick": false
+    "pick": false,
+    "clicks2d": 0
   },
   {
     "id": "sharge-disk-pro-2",
@@ -162,7 +172,8 @@
     "image": "images/sharge-disk-pro-2.jpg",
     "link": "https://link.coupang.com/a/jv6fLKlJK0",
     "tags": ["샤지", "SHARGE", "디스크프로", "Disk Pro", "SSD", "멀티허브", "허브", "외장SSD", "PSSD", "PSSD", "M.2"],
-    "pick": false
+    "pick": false,
+    "clicks2d": 0
   },
   {
     "id": "dji-romo-p2",
@@ -177,7 +188,8 @@
     "image": "images/dji-romo-p2.jpg",
     "link": "https://link.coupang.com/a/jvqJVnAV7A",
     "tags": ["DJI", "디제이아이", "로모", "ROMO", "로봇청소기", "물걸레", "청소기"],
-    "pick": true
+    "pick": true,
+    "clicks2d": 0
   },
   {
     "id": "elago-90-degree-cable",
@@ -192,7 +204,8 @@
     "image": "images/elago-90-degree-cable.jpg",
     "link": "https://link.coupang.com/a/jvpS9yb9tA",
     "tags": ["엘라고", "elago", "충전케이블", "케이블", "USB-C", "C to C", "PD", "90도", "고속충전"],
-    "pick": false
+    "pick": false,
+    "clicks2d": 0
   },
   {
     "id": "rotima-humidifier-j6",
@@ -207,6 +220,7 @@
     "image": "images/rotima-humidifier-j6.jpg",
     "link": "https://link.coupang.com/a/jvdStRJfYy",
     "tags": ["로티마", "Rotima", "가습기", "초음파가습기", "무드등", "4L", "J6"],
-    "pick": false
+    "pick": false,
+    "clicks2d": 0
   }
 ]

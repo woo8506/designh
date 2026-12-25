@@ -6,6 +6,7 @@
 
   const CATEGORY_ORDER = ['오디오', '테크·충전', '홈카페·조명', '가전·데스크', '가방·정리'];
   const ALL = '전체';
+  const DEALS = '할인상품';
   const NEW_WINDOW_DAYS = 14;
 
   const $ = (sel, root = document) => root.querySelector(sel);
@@ -68,16 +69,41 @@
       image,
       imageAlt: p.imageAlt || `${p.name} 제품 이미지`,
       tags: Array.isArray(p.tags) ? p.tags : [],
+      // 최근 2일간 클릭수 — 없거나 null·비숫자면 0으로 취급
+      clicks2d: toCount(p.clicks2d),
       _search: [p.name, p.brand, p.category, p.blurb, ...(p.tags || [])]
         .join(' ')
         .toLowerCase(),
     };
   }
 
+  function toCount(v) {
+    const n = typeof v === 'number' ? v : Number(v);
+    return Number.isFinite(n) && n > 0 ? n : 0;
+  }
+
   /* ───────────────────────── 가격 표시 ───────────────────────── */
   function discountRate(p) {
     if (!p.price || !p.originalPrice || p.originalPrice <= p.price) return 0;
     return Math.round((1 - p.price / p.originalPrice) * 100);
+  }
+
+  function discountAmount(p) {
+    if (!p.price || !p.originalPrice || p.originalPrice <= p.price) return 0;
+    return p.originalPrice - p.price;
+  }
+
+  function isDeal(p) {
+    return discountRate(p) > 0;
+  }
+
+  /* 할인율 내림차순 → 할인 금액 내림차순 → 최신순 */
+  function sortDeals(list) {
+    return list.slice().sort((a, b) =>
+      discountRate(b) - discountRate(a) ||
+      discountAmount(b) - discountAmount(a) ||
+      String(b.date || '').localeCompare(String(a.date || ''))
+    );
   }
 
   function priceHtml(p) {
@@ -145,7 +171,11 @@
     const track = $('#picksTrack');
     if (!track) return;
     const picks = state.products.filter((p) => p.pick);
-    const list = picks.length ? picks : state.products;
+    const base = picks.length ? picks : state.products;
+    // 최근 2일간 클릭수(clicks2d) 많은 순 → 동점이면 최신순
+    const list = base.slice().sort((a, b) =>
+      (b.clicks2d - a.clicks2d) || String(b.date || '').localeCompare(String(a.date || ''))
+    );
 
     track.innerHTML = list.map((p) => {
       const meta = p.price != null
@@ -166,11 +196,51 @@
     updateCarouselNav();
   }
 
-  function setupCarousel() {
-    const track = $('#picksTrack');
-    const prev = $('#carouselPrev');
-    const next = $('#carouselNext');
+  /* ───────────────────────── 할인 상품 가로 스크롤 ───────────────────────── */
+  function renderDeals() {
+    const section = $('#dealsSection');
+    const track = $('#dealsTrack');
+    if (!section || !track) return;
+
+    const deals = sortDeals(state.products.filter(isDeal));
+    if (!deals.length) {
+      track.innerHTML = '';
+      section.hidden = true;
+      return;
+    }
+
+    track.innerHTML = deals.map((p) => {
+      const off = discountRate(p);
+      return `
+        <a class="pick deal" href="${esc(p.link)}" target="_blank" rel="noopener noreferrer sponsored"
+           aria-label="${esc(p.name)} — ${off}% 할인, 쿠팡에서 보기 (새 창)">
+          <span class="pick__media">
+            <img src="${esc(p.image)}" alt="${esc(p.imageAlt)}" loading="lazy" width="800" height="800">
+            <span class="deal__badge">${off}%</span>
+          </span>
+          <span class="pick__cat deal__cat">${esc(p.category || '')}</span>
+          <span class="pick__name">${esc(p.name)}</span>
+          <span class="deal__price">
+            <strong class="deal__now">${formatPrice(p.price)}</strong>
+            <s class="deal__was">${formatPrice(p.originalPrice)}</s>
+          </span>
+        </a>`;
+    }).join('');
+
+    section.hidden = false;
+    bindImageFallback(track);
+    updateCarouselNav();
+  }
+
+  const carousels = [];
+
+  function setupCarousel(trackSel, prevSel, nextSel) {
+    const track = $(trackSel);
+    const prev = $(prevSel);
+    const next = $(nextSel);
     if (!track || !prev || !next) return;
+
+    carousels.push({ track, prev, next });
 
     const page = () => Math.max(240, Math.round(track.clientWidth * 0.82));
     prev.addEventListener('click', () => track.scrollBy({ left: -page(), behavior: 'smooth' }));
@@ -181,22 +251,12 @@
       if (raf) return;
       raf = requestAnimationFrame(() => {
         raf = 0;
-        updateCarouselNav();
+        updateNav(track, prev, next);
       });
     }, { passive: true });
-
-    window.addEventListener('resize', updateCarouselNav);
-    if (document.fonts && document.fonts.ready) {
-      document.fonts.ready.then(updateCarouselNav).catch(() => {});
-    }
-    updateCarouselNav();
   }
 
-  function updateCarouselNav() {
-    const track = $('#picksTrack');
-    const prev = $('#carouselPrev');
-    const next = $('#carouselNext');
-    if (!track || !prev || !next) return;
+  function updateNav(track, prev, next) {
     const max = track.scrollWidth - track.clientWidth;
     if (max <= 2) {
       prev.disabled = true;
@@ -207,12 +267,27 @@
     next.disabled = track.scrollLeft >= max - 2;
   }
 
+  function updateCarouselNav() {
+    carousels.forEach(({ track, prev, next }) => updateNav(track, prev, next));
+  }
+
+  function setupCarousels() {
+    setupCarousel('#picksTrack', '#carouselPrev', '#carouselNext');
+    setupCarousel('#dealsTrack', '#dealsPrev', '#dealsNext');
+
+    window.addEventListener('resize', updateCarouselNav);
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(updateCarouselNav).catch(() => {});
+    }
+    updateCarouselNav();
+  }
+
   /* ───────────────────────── 카테고리 칩 ───────────────────────── */
   function categories() {
     const present = [...new Set(state.products.map((p) => p.category).filter(Boolean))];
     const ordered = CATEGORY_ORDER.filter((c) => present.includes(c));
     const rest = present.filter((c) => !CATEGORY_ORDER.includes(c));
-    return [ALL, ...ordered, ...rest];
+    return [ALL, DEALS, ...ordered, ...rest];
   }
 
   function renderChips() {
@@ -236,11 +311,17 @@
   /* ───────────────────────── 필터 + 그리드 ───────────────────────── */
   function filtered() {
     const terms = state.query.trim().toLowerCase().split(/\s+/).filter(Boolean);
-    return state.products.filter((p) => {
-      if (state.category !== ALL && p.category !== state.category) return false;
+    const list = state.products.filter((p) => {
+      if (state.category === DEALS) {
+        if (!isDeal(p)) return false;
+      } else if (state.category !== ALL && p.category !== state.category) {
+        return false;
+      }
       if (!terms.length) return true;
       return terms.every((t) => p._search.includes(t));
     });
+    // 할인상품 칩은 할인율 큰 순서, 그 외에는 최신순(데이터 순서) 유지
+    return state.category === DEALS ? sortDeals(list) : list;
   }
 
   function renderGrid() {
@@ -391,9 +472,10 @@
 
     renderSpotlight();
     renderPicks();
+    renderDeals();
     renderChips();
     renderGrid();
-    setupCarousel();
+    setupCarousels();
     setupSearch();
     setupShare();
   }

@@ -84,7 +84,7 @@
     <section class="section" aria-labelledby="picksTitle">
       <div class="section__head">
         <h2 id="picksTitle">추천 상품</h2>
-        <span class="section__hint">좌우로 넘겨 보세요</span>
+        <span class="section__hint">클릭 많은 순 · 좌우로 넘겨 보세요</span>
       </div>
       <div class="carousel">
         <button class="carousel__nav carousel__nav--prev" id="carouselPrev" type="button" aria-label="이전 상품 보기">
@@ -92,6 +92,23 @@
         </button>
         <div class="carousel__track" id="picksTrack" tabindex="0" aria-label="추천 상품 목록"></div>
         <button class="carousel__nav carousel__nav--next" id="carouselNext" type="button" aria-label="다음 상품 보기">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9.5 5.5 6.5 6.5-6.5 6.5"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- 할인 상품 가로 스크롤 (할인율 큰 순, JS가 채움 · 할인 상품이 없으면 숨김) -->
+    <section class="section" id="dealsSection" aria-labelledby="dealsTitle" hidden>
+      <div class="section__head">
+        <h2 id="dealsTitle">할인 상품</h2>
+        <span class="section__hint">할인율 높은 순 · 좌우로 넘겨 보세요</span>
+      </div>
+      <div class="carousel">
+        <button class="carousel__nav carousel__nav--prev" id="dealsPrev" type="button" aria-label="이전 할인 상품 보기">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.5 5.5-6.5 6.5 6.5 6.5"/></svg>
+        </button>
+        <div class="carousel__track" id="dealsTrack" tabindex="0" aria-label="할인 상품 목록"></div>
+        <button class="carousel__nav carousel__nav--next" id="dealsNext" type="button" aria-label="다음 할인 상품 보기">
           <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9.5 5.5 6.5 6.5-6.5 6.5"/></svg>
         </button>
       </div>

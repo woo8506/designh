@@ -34,12 +34,14 @@ designh-store/
   "image": "images/new-product.jpg",
   "link": "https://link.coupang.com/a/XXXX",
   "tags": ["검색키워드1", "검색키워드2"],
-  "pick": true
+  "pick": true,
+  "clicks2d": 0
 }
 ```
 
 - `price`를 모르면 `null`로 두면 카드에 "쿠팡에서 가격 확인"으로 표시됩니다.
-- `pick: true`인 상품이 상단 "추천 상품" 가로 스크롤에 노출됩니다.
+- `pick: true`인 상품이 상단 "추천 상품" 가로 스크롤에 노출됩니다. 추천 상품은 최근 2일간 클릭수(`clicks2d`) 많은 순 → 동점이면 최신순으로 정렬되고, `clicks2d`가 없거나 `null`이면 `0`으로 취급합니다.
+- `originalPrice > price`인 할인 상품은 "추천 상품" 아래 "할인 상품" 가로 스크롤에 할인율 큰 순서(동점이면 할인 금액 → 최신순)로 자동 진열되고, 카테고리 칩의 `할인상품`으로도 모아 볼 수 있습니다.
 - `date`가 가장 최신인 상품이 헤더의 **"최근 올라온 상품"** 카드에 자동으로 올라갑니다.
 - `category`는 `오디오`, `테크·충전`, `홈카페·조명`, `가전·데스크`, `가방·정리` 중 하나를 쓰면 칩 순서가 고정됩니다. 새 카테고리도 그냥 추가하면 자동으로 칩이 생깁니다.
 - 모든 상품 링크는 `target="_blank" rel="noopener noreferrer sponsored"`로 열립니다.
