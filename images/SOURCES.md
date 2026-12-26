@@ -1,9 +1,10 @@
-# 상품 이미지 출처 (2026-12-25 수집 · 800×800 정사각 크롭)
+# 상품 이미지 출처 (2026-12-25~26 수집 · 800×800 정사각 크롭)
 
 스토어 썸네일은 각 브랜드 공식 페이지/공식 판매 채널의 제품 이미지를 내려받아 1:1로 크롭했습니다.
 
 | 파일 | 상품 | 출처 |
 | --- | --- | --- |
+| timemore-black-mirror-basic3.jpg | 타임모어 블랙 미러 베이직 3 커피 저울 (블랙) | 타임모어 한국 공식몰 제품 이미지(1440×1440) — `cdn-optimized.imweb.me/upload/S20220520102e5cb76b4f4/661cdf5edb9f9.jpg?w=1920` (https://www.timemore.co.kr/26/?idx=369) |
 | balmuda-the-clock.jpg | 발뮤다 The Clock (실버) | BALMUDA 공식 제품 페이지 — `balmudtr0795.cdn-nhncommerce.com/img/dpx/the_clock/…` / `godomall-storage.cdn-nhncommerce.com/.../goods/13148/image/detail/13148_detail_518.jpg` |
 | audio-technica-sound-burger.jpg | 오디오테크니카 Sound Burger AT-SB727 (블랙) | Audio-Technica 공식 제품 페이지 — `www.audio-technica.com/media/catalog/product/cache/fa44b156868243d1a7761f4fbc851c75/a/t/at-sb727_bk_04_lc.png` |
 | nothing-headphone-1.jpg | 낫싱 Nothing Headphone (1) (화이트) | nothing.tech 공식 Shopify CDN — `cdn.shopify.com/s/files/1/0585/1172/0640/files/headphone-1-white-3_4-view-thumbnail.webp` |

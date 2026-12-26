@@ -1,5 +1,21 @@
 [
   {
+    "id": "timemore-black-mirror-basic3",
+    "name": "타임모어 블랙 미러 베이직 3 커피 저울",
+    "brand": "TIMEMORE",
+    "category": "홈카페·조명",
+    "blurb": "블랙·화이트 · 140×120×20mm · 약 300g · 0.1g 정밀 센서 · 3가지 브루잉 모드 · USB-C 1,600mAh",
+    "price": 35900,
+    "originalPrice": null,
+    "priceNote": "로켓직구 · 해외 발송 · 12/26 가격추적 기준 35,900~54,270원(옵션별)",
+    "date": "2026-12-26",
+    "image": "images/timemore-black-mirror-basic3.jpg",
+    "link": "https://link.coupang.com/a/jNvjKrMnSe",
+    "tags": ["타임모어", "TIMEMORE", "블랙미러베이직3", "커피저울", "전자저울", "홈카페", "커피용품", "드립저울", "블랙"],
+    "pick": true,
+    "clicks2d": 0
+  },
+  {
     "id": "balmuda-the-clock",
     "name": "발뮤다 The Clock",
     "brand": "BALMUDA",
