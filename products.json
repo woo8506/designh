@@ -1,5 +1,21 @@
 [
   {
+    "id": "hario-switch-360",
+    "name": "하리오 침출식 드리퍼 스위치 360",
+    "brand": "HARIO",
+    "category": "홈카페·조명",
+    "blurb": "블랙 · 내열유리 볼 · 스테인리스 구슬 밸브 스위치 · 360mL(1~3잔) · VCF-03W 필터 40매 포함",
+    "price": 39900,
+    "originalPrice": null,
+    "priceNote": "로켓배송 · 무료배송 · 12/27 기준 39,900원",
+    "date": "2026-12-27",
+    "image": "images/hario-switch-360.jpg",
+    "link": "https://link.coupang.com/a/jO8vUS9Rmu",
+    "tags": ["하리오", "HARIO", "하리오스위치", "스위치360", "드리퍼", "침출식드리퍼", "핸드드립", "홈카페", "커피"],
+    "pick": true,
+    "clicks2d": 0
+  },
+  {
     "id": "timemore-black-mirror-basic3",
     "name": "타임모어 블랙 미러 베이직 3 커피 저울",
     "brand": "TIMEMORE",
