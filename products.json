@@ -1,5 +1,21 @@
 [
   {
+    "id": "time-timer-plus-60",
+    "name": "타임타이머 플러스 60분 화이트",
+    "brand": "Time Timer",
+    "category": "가전·데스크",
+    "blurb": "화이트 · 60분 시각 타이머 · 일시정지 버튼 · 무소음 · 14.5×18×4.5cm · 240g",
+    "price": 60000,
+    "originalPrice": null,
+    "priceNote": "로켓배송 · 12/28 기준 60,000원 (국내 정가 80,000원)",
+    "date": "2026-12-28",
+    "image": "images/time-timer-plus-60.jpg",
+    "link": "https://link.coupang.com/a/jQMPxb0i16",
+    "tags": ["타임타이머", "TimeTimer", "타임타이머플러스", "탁상시계", "시각타이머", "데스크테리어"],
+    "pick": true,
+    "clicks2d": 0
+  },
+  {
     "id": "hario-switch-360",
     "name": "하리오 침출식 드리퍼 스위치 360",
     "brand": "HARIO",

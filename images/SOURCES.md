@@ -4,6 +4,7 @@
 
 | 파일 | 상품 | 출처 |
 | --- | --- | --- |
+| time-timer-plus-60.jpg | 타임타이머 플러스 60분 화이트 (TTP7-WHT-W) | Time Timer 공식 제품 페이지 스튜디오 컷(2000×2000) — `www.timetimer.com/cdn/shop/files/TTP7-WHT-W_Front_2000x.png` (https://www.timetimer.com/products/time-timer-plus) |
 | hario-switch-360.jpg | 하리오 침출식 드리퍼 스위치 360 (SSD-360-B, 블랙) | HARIO 공식 제품 페이지(일본) 스튜디오 컷(1000×1000) — `www.hario.cc/Items/SSD-360-B_files/SSD.jpg` (https://www.hario.cc/Items/SSD-360-B.html) |
 | timemore-black-mirror-basic3.jpg | 타임모어 블랙 미러 베이직 3 커피 저울 (블랙) | 타임모어 한국 공식몰 제품 이미지(1440×1440) — `cdn-optimized.imweb.me/upload/S20220520102e5cb76b4f4/661cdf5edb9f9.jpg?w=1920` (https://www.timemore.co.kr/26/?idx=369) |
 | balmuda-the-clock.jpg | 발뮤다 The Clock (실버) | BALMUDA 공식 제품 페이지 — `balmudtr0795.cdn-nhncommerce.com/img/dpx/the_clock/…` / `godomall-storage.cdn-nhncommerce.com/.../goods/13148/image/detail/13148_detail_518.jpg` |
