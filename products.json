@@ -1,5 +1,21 @@
 [
   {
+    "id": "leuchtturm1917-medium-a5-navy",
+    "name": "로이텀1917 하드커버 미디움 A5 도트 노트 네이비",
+    "brand": "LEUCHTTURM1917",
+    "category": "가전·데스크",
+    "blurb": "네이비 · 145×210mm(A5) · 251쪽 · 80g/m² · 5mm 도트 · 하드커버",
+    "price": 33900,
+    "originalPrice": null,
+    "priceNote": "로켓배송 · 12/29 기준 33,900원",
+    "date": "2026-12-29",
+    "image": "images/leuchtturm1917-medium-a5-navy.jpg",
+    "link": "https://link.coupang.com/a/jSrM3pvdVQ",
+    "tags": ["로이텀1917", "Leuchtturm1917", "도트노트", "하드커버노트", "A5노트", "데스크테리어"],
+    "pick": true,
+    "clicks2d": 0
+  },
+  {
     "id": "time-timer-plus-60",
     "name": "타임타이머 플러스 60분 화이트",
     "brand": "Time Timer",
