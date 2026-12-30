@@ -4,6 +4,7 @@
 
 | 파일 | 상품 | 출처 |
 | --- | --- | --- |
+| kinto-dayoff-tumbler-900-white.jpg | 킨토 데이오프 텀블러 900ml 화이트 (No. 21081) | KINTO 일본 공식 Shopify CDN 스튜디오 컷(1500×1500) — `cdn.shopify.com/s/files/1/0093/4785/8510/files/21081_t_001_1.jpg` (https://kinto.co.jp/products/21081) |
 | leuchtturm1917-medium-a5-navy.jpg | 로이텀1917 하드커버 미디움 A5 도트 노트 (네이비, 342925) | LEUCHTTURM1917 공식 제품 페이지 스튜디오 컷(1181×1181) — `www.leuchtturm1917.com/media/productdetail/3072x3072/342925/notebook-medium-a5-hardcover-251-numbered-pages-navy-dotted.jpg` (https://www.leuchtturm1917.com/notebook-medium-a5-hardcover-251-numbered-pages-navy-dotted.html) |
 | time-timer-plus-60.jpg | 타임타이머 플러스 60분 화이트 (TTP7-WHT-W) | Time Timer 공식 제품 페이지 스튜디오 컷(2000×2000) — `www.timetimer.com/cdn/shop/files/TTP7-WHT-W_Front_2000x.png` (https://www.timetimer.com/products/time-timer-plus) |
 | hario-switch-360.jpg | 하리오 침출식 드리퍼 스위치 360 (SSD-360-B, 블랙) | HARIO 공식 제품 페이지(일본) 스튜디오 컷(1000×1000) — `www.hario.cc/Items/SSD-360-B_files/SSD.jpg` (https://www.hario.cc/Items/SSD-360-B.html) |

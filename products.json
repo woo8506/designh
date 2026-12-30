@@ -1,5 +1,28 @@
 [
   {
+    "id": "kinto-dayoff-tumbler-900-white",
+    "name": "킨토 데이오프 텀블러 900ml 화이트",
+    "brand": "KINTO",
+    "category": "홈카페·조명",
+    "blurb": "화이트 · 900ml · φ89×H272mm(본체 208mm) · 약 500g · 18-8 스테인리스 이중진공 · 파우더 코팅 · 보온 70℃↑/보냉 6℃↓ (6시간)",
+    "price": 33270,
+    "originalPrice": 82000,
+    "priceNote": "로켓배송 · 12/30 기준 33,270원 (국내 공식 정가 82,000원)",
+    "date": "2026-12-30",
+    "image": "images/kinto-dayoff-tumbler-900-white.jpg",
+    "link": "https://link.coupang.com/a/jT6GHLOjh6",
+    "tags": [
+      "킨토",
+      "KINTO",
+      "데이오프텀블러",
+      "텀블러",
+      "보온텀블러",
+      "미니멀디자인"
+    ],
+    "pick": true,
+    "clicks2d": 0
+  },
+  {
     "id": "leuchtturm1917-medium-a5-navy",
     "name": "로이텀1917 하드커버 미디움 A5 도트 노트 네이비",
     "brand": "LEUCHTTURM1917",
@@ -11,7 +34,14 @@
     "date": "2026-12-29",
     "image": "images/leuchtturm1917-medium-a5-navy.jpg",
     "link": "https://link.coupang.com/a/jSrM3pvdVQ",
-    "tags": ["로이텀1917", "Leuchtturm1917", "도트노트", "하드커버노트", "A5노트", "데스크테리어"],
+    "tags": [
+      "로이텀1917",
+      "Leuchtturm1917",
+      "도트노트",
+      "하드커버노트",
+      "A5노트",
+      "데스크테리어"
+    ],
     "pick": true,
     "clicks2d": 0
   },
@@ -27,7 +57,14 @@
     "date": "2026-12-28",
     "image": "images/time-timer-plus-60.jpg",
     "link": "https://link.coupang.com/a/jQMPxb0i16",
-    "tags": ["타임타이머", "TimeTimer", "타임타이머플러스", "탁상시계", "시각타이머", "데스크테리어"],
+    "tags": [
+      "타임타이머",
+      "TimeTimer",
+      "타임타이머플러스",
+      "탁상시계",
+      "시각타이머",
+      "데스크테리어"
+    ],
     "pick": true,
     "clicks2d": 0
   },
@@ -43,7 +80,17 @@
     "date": "2026-12-27",
     "image": "images/hario-switch-360.jpg",
     "link": "https://link.coupang.com/a/jO8vUS9Rmu",
-    "tags": ["하리오", "HARIO", "하리오스위치", "스위치360", "드리퍼", "침출식드리퍼", "핸드드립", "홈카페", "커피"],
+    "tags": [
+      "하리오",
+      "HARIO",
+      "하리오스위치",
+      "스위치360",
+      "드리퍼",
+      "침출식드리퍼",
+      "핸드드립",
+      "홈카페",
+      "커피"
+    ],
     "pick": true,
     "clicks2d": 0
   },
@@ -59,7 +106,17 @@
     "date": "2026-12-26",
     "image": "images/timemore-black-mirror-basic3.jpg",
     "link": "https://link.coupang.com/a/jNvjKrMnSe",
-    "tags": ["타임모어", "TIMEMORE", "블랙미러베이직3", "커피저울", "전자저울", "홈카페", "커피용품", "드립저울", "블랙"],
+    "tags": [
+      "타임모어",
+      "TIMEMORE",
+      "블랙미러베이직3",
+      "커피저울",
+      "전자저울",
+      "홈카페",
+      "커피용품",
+      "드립저울",
+      "블랙"
+    ],
     "pick": true,
     "clicks2d": 0
   },
@@ -75,7 +132,17 @@
     "date": "2026-12-25",
     "image": "images/balmuda-the-clock.jpg",
     "link": "https://link.coupang.com/a/jLOAm1NBE4",
-    "tags": ["발뮤다", "BALMUDA", "The Clock", "더클락", "탁상시계", "알람시계", "무드등", "인테리어소품", "실버"],
+    "tags": [
+      "발뮤다",
+      "BALMUDA",
+      "The Clock",
+      "더클락",
+      "탁상시계",
+      "알람시계",
+      "무드등",
+      "인테리어소품",
+      "실버"
+    ],
     "pick": true,
     "clicks2d": 0
   },
@@ -91,7 +158,17 @@
     "date": "2026-12-24",
     "image": "images/audio-technica-sound-burger.jpg",
     "link": "https://link.coupang.com/a/jJ9qS7I7I4",
-    "tags": ["오디오테크니카", "Audio-Technica", "사운드버거", "Sound Burger", "AT-SB727", "턴테이블", "LP", "블루투스", "포터블턴테이블"],
+    "tags": [
+      "오디오테크니카",
+      "Audio-Technica",
+      "사운드버거",
+      "Sound Burger",
+      "AT-SB727",
+      "턴테이블",
+      "LP",
+      "블루투스",
+      "포터블턴테이블"
+    ],
     "pick": true,
     "clicks2d": 0
   },
@@ -107,7 +184,18 @@
     "date": "2026-12-23",
     "image": "images/nothing-headphone-1.jpg",
     "link": "https://link.coupang.com/a/jIuj7w1OWO",
-    "tags": ["낫싱", "Nothing", "헤드폰", "노이즈캔슬링", "ANC", "무선헤드폰", "KEF", "LDAC", "화이트", "블랙"],
+    "tags": [
+      "낫싱",
+      "Nothing",
+      "헤드폰",
+      "노이즈캔슬링",
+      "ANC",
+      "무선헤드폰",
+      "KEF",
+      "LDAC",
+      "화이트",
+      "블랙"
+    ],
     "pick": true,
     "clicks2d": 0
   },
@@ -123,7 +211,17 @@
     "date": "2026-12-22",
     "image": "images/fellow-stagg-ekg-pro.jpg",
     "link": "https://link.coupang.com/a/jGPAOmiMh3",
-    "tags": ["펠로우", "Fellow", "스태그", "EKG", "전기주전자", "구즈넥", "드립포트", "홈카페", "커피"],
+    "tags": [
+      "펠로우",
+      "Fellow",
+      "스태그",
+      "EKG",
+      "전기주전자",
+      "구즈넥",
+      "드립포트",
+      "홈카페",
+      "커피"
+    ],
     "pick": true,
     "clicks2d": 0
   },
@@ -139,7 +237,15 @@
     "date": "2026-12-21",
     "image": "images/peak-design-tech-pouch.jpg",
     "link": "https://link.coupang.com/a/jFa0Sj8Yiy",
-    "tags": ["피크디자인", "Peak Design", "테크파우치", "파우치", "가방정리", "케이블정리", "차콜"],
+    "tags": [
+      "피크디자인",
+      "Peak Design",
+      "테크파우치",
+      "파우치",
+      "가방정리",
+      "케이블정리",
+      "차콜"
+    ],
     "pick": true,
     "clicks2d": 0
   },
@@ -155,7 +261,16 @@
     "date": "2026-12-20",
     "image": "images/belkin-ultracharge-3in1.jpg",
     "link": "https://link.coupang.com/a/jDvS2838Ee",
-    "tags": ["벨킨", "Belkin", "무선충전", "Qi2", "맥세이프", "3in1", "충전독", "울트라차지"],
+    "tags": [
+      "벨킨",
+      "Belkin",
+      "무선충전",
+      "Qi2",
+      "맥세이프",
+      "3in1",
+      "충전독",
+      "울트라차지"
+    ],
     "pick": true,
     "clicks2d": 0
   },
@@ -171,7 +286,16 @@
     "date": "2026-12-19",
     "image": "images/marshall-emberton-iii.jpg",
     "link": "https://link.coupang.com/a/jBQ8937bC8",
-    "tags": ["마샬", "Marshall", "엠버튼", "Emberton", "블루투스스피커", "포터블스피커", "스피커", "크림"],
+    "tags": [
+      "마샬",
+      "Marshall",
+      "엠버튼",
+      "Emberton",
+      "블루투스스피커",
+      "포터블스피커",
+      "스피커",
+      "크림"
+    ],
     "pick": true,
     "clicks2d": 0
   },
@@ -187,7 +311,17 @@
     "date": "2026-12-18",
     "image": "images/lumena-space-on-plus.jpg",
     "link": "https://link.coupang.com/a/jAb3KM2s68",
-    "tags": ["루메나", "LUMENA", "스페이스온", "SPACE ON", "테이블램프", "무드등", "조명", "무선조명", "캠핑조명"],
+    "tags": [
+      "루메나",
+      "LUMENA",
+      "스페이스온",
+      "SPACE ON",
+      "테이블램프",
+      "무드등",
+      "조명",
+      "무선조명",
+      "캠핑조명"
+    ],
     "pick": true,
     "clicks2d": 0
   },
@@ -203,7 +337,15 @@
     "date": "2026-12-17",
     "image": "images/vornado-660w.jpg",
     "link": "https://link.coupang.com/a/jyxaZVzpNk",
-    "tags": ["보네이도", "Vornado", "에어써큘레이터", "서큘레이터", "선풍기", "공기순환", "화이트"],
+    "tags": [
+      "보네이도",
+      "Vornado",
+      "에어써큘레이터",
+      "서큘레이터",
+      "선풍기",
+      "공기순환",
+      "화이트"
+    ],
     "pick": true,
     "clicks2d": 0
   },
@@ -219,7 +361,16 @@
     "date": "2026-12-16",
     "image": "images/hanil-electric-cushion.jpg",
     "link": "https://link.coupang.com/a/jwSioE8KL7",
-    "tags": ["한일의료기", "HanilMedical", "전기방석", "전기매트", "온열", "황토", "겨울", "사무실"],
+    "tags": [
+      "한일의료기",
+      "HanilMedical",
+      "전기방석",
+      "전기매트",
+      "온열",
+      "황토",
+      "겨울",
+      "사무실"
+    ],
     "pick": false,
     "clicks2d": 0
   },
@@ -235,7 +386,19 @@
     "date": "2026-12-16",
     "image": "images/sharge-disk-pro-2.jpg",
     "link": "https://link.coupang.com/a/jv6fLKlJK0",
-    "tags": ["샤지", "SHARGE", "디스크프로", "Disk Pro", "SSD", "멀티허브", "허브", "외장SSD", "PSSD", "PSSD", "M.2"],
+    "tags": [
+      "샤지",
+      "SHARGE",
+      "디스크프로",
+      "Disk Pro",
+      "SSD",
+      "멀티허브",
+      "허브",
+      "외장SSD",
+      "PSSD",
+      "PSSD",
+      "M.2"
+    ],
     "pick": false,
     "clicks2d": 0
   },
@@ -251,7 +414,15 @@
     "date": "2026-12-16",
     "image": "images/dji-romo-p2.jpg",
     "link": "https://link.coupang.com/a/jvqJVnAV7A",
-    "tags": ["DJI", "디제이아이", "로모", "ROMO", "로봇청소기", "물걸레", "청소기"],
+    "tags": [
+      "DJI",
+      "디제이아이",
+      "로모",
+      "ROMO",
+      "로봇청소기",
+      "물걸레",
+      "청소기"
+    ],
     "pick": true,
     "clicks2d": 0
   },
@@ -267,7 +438,17 @@
     "date": "2026-12-16",
     "image": "images/elago-90-degree-cable.jpg",
     "link": "https://link.coupang.com/a/jvpS9yb9tA",
-    "tags": ["엘라고", "elago", "충전케이블", "케이블", "USB-C", "C to C", "PD", "90도", "고속충전"],
+    "tags": [
+      "엘라고",
+      "elago",
+      "충전케이블",
+      "케이블",
+      "USB-C",
+      "C to C",
+      "PD",
+      "90도",
+      "고속충전"
+    ],
     "pick": false,
     "clicks2d": 0
   },
@@ -283,7 +464,15 @@
     "date": "2026-12-15",
     "image": "images/rotima-humidifier-j6.jpg",
     "link": "https://link.coupang.com/a/jvdStRJfYy",
-    "tags": ["로티마", "Rotima", "가습기", "초음파가습기", "무드등", "4L", "J6"],
+    "tags": [
+      "로티마",
+      "Rotima",
+      "가습기",
+      "초음파가습기",
+      "무드등",
+      "4L",
+      "J6"
+    ],
     "pick": false,
     "clicks2d": 0
   }
