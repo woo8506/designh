@@ -26,3 +26,4 @@
 
 > 새 상품을 추가할 때도 같은 방식으로 공식/대표 이미지를 800×800 정사각으로 저장해 `images/`에 넣고 `products.json`에 파일명을 적으면 됩니다.
 | weck-mold-741-370ml.jpg | WECK 웩 몰드 741 370ml 몰드형 유리용기 | WECK Canada 공식 741 Mold Jar 제품 이미지(1620×1620 PNG) — `weckjars.ca/cdn/shop/files/741.png` (https://weckjars.ca/products/weck-741-mold-jar-370ml), 배경 #f4f3f0 합성 후 800×800 크롭 |
+| moleskine-2027-classic-daily-hardcover-black.jpg | 몰스킨 2027 클래식 데일리 하드커버 다이어리 라지 블랙 | Moleskine 공식 제품 페이지(gtin_8056999279363_01, large-PDP PNG) — `moleskine.com/shop/planners/12-month-planner/daily-planners/classic-planner-2027-large-black-8056999279363.html`, 800×800 흰 배경 중앙 배치 |

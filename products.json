@@ -1,5 +1,28 @@
 [
   {
+    "id": "moleskine-2027-classic-daily-hardcover-black",
+    "name": "몰스킨 2027 클래식 데일리 하드커버 다이어리 라지 블랙",
+    "brand": "MOLESKINE",
+    "category": "가전·데스크",
+    "blurb": "라지 13×21cm · 400페이지 · 하루 한 페이지 · 아이보리 70g/m² FSC 종이 · 고무 밴드·리본 북마크·확장형 메모 포켓",
+    "price": 36500,
+    "originalPrice": null,
+    "priceNote": "로켓배송 · 1/1 기준 36,500원 (공식몰 정가 55,000원·공식몰 판매가 38,500원)",
+    "date": "2027-01-01",
+    "image": "images/moleskine-2027-classic-daily-hardcover-black.jpg",
+    "link": "https://link.coupang.com/a/jXoJzw3XPt",
+    "tags": [
+      "몰스킨",
+      "Moleskine",
+      "2027다이어리",
+      "클래식데일리",
+      "하드커버다이어리",
+      "데스크테리어"
+    ],
+    "pick": true,
+    "clicks2d": 0
+  },
+  {
     "id": "weck-mold-741-370ml",
     "name": "WECK 웩 몰드형 유리용기 370ml 3개 (고무링·클립 포함)",
     "brand": "WECK",
